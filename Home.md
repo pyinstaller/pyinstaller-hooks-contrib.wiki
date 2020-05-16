@@ -6,4 +6,3 @@ TODO: Turn the list into links
 
 * A contributions guide.
 * Information on how to write hooks.
-* A list of supported packages.
