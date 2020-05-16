@@ -1,0 +1,1 @@
+Copyright (c) PyInstaller development team
