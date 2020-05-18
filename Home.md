@@ -2,4 +2,4 @@
 
 This Wiki contains:
 
-* A [contributions guide](https://github.com/pyinstaller/pyinstaller-hooks-contrib/wiki/Contributions-Development-Guide).
+* A [contributions guide](https://github.com/pyinstaller/pyinstaller-hooks-contrib/wiki/Development-Guide).
