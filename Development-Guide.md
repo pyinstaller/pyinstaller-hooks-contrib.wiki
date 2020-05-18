@@ -4,7 +4,7 @@
 * Fork this repo. 
 * Clone your fork repository locally. 
 * Make your changes
-* If your change meets any of the following conditions, please add a [changelog entry]:
+* If your change meets any of the following conditions, please add a [changelog entry](#changelog-entries):
   * Adding/editing a hook.
   * Adding/updating the tests.
 
