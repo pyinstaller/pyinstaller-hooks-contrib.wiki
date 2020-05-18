@@ -24,5 +24,3 @@
 ## Changelog entries
 
 See the [changelog entry README](https://github.com/pyinstaller/pyinstaller-hooks-contrib/blob/master/news/README.txt).
-
-## 
