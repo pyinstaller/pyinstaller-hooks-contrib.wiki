@@ -4,7 +4,7 @@
 * Fork this repo. 
 * Clone your fork repository locally. 
 * Make your changes
-* If your change meets any of the following conditions, please add a changelog entry:
+* If your change meets any of the following conditions, please add a [changelog entry]:
   * Adding/editing a hook.
   * Adding/updating the tests.
 
@@ -21,4 +21,8 @@
 * If you've rebased, or you're history has diverged from the origin remote, you'll need to push with 
   `git push -f` otherwise github will refuse the change.
 
+## Changelog entries
 
+See the [changelog entry README](https://github.com/pyinstaller/pyinstaller-hooks-contrib/blob/master/news/README.txt).
+
+## 
